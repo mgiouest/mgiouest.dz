@@ -268,7 +268,7 @@ body {
 .about-image {
   overflow: hidden;
   border-radius: 8px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
 }
 
 .about-image img {
